@@ -115,4 +115,21 @@ You should take these steps to get ready to start contributing to the project.
 4. Check here on[ how to clone the repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 5. Create your branch from develop branch (Ref. README). [How to create a branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
 6. Code and submit a PR.
-7. Move the issue to the Issue Tracker Board, e.g., Todo, In-progress and Done
+7. Move the issue to the Issue Tracker Board, e.g., Todo, In-progress and Done.
+
+
+## Project Deliverables: (10 weeks)
+
+* 1st Sprint (2 weeks): ADMIN - AUTH | DASHBOARD | PROFILE | SETTINGS
+
+* 2nd Sprint (2 weeks): 1. ADMIN - MESSAGES | CHATS | DISCUSSION FORUM
+                       2. ADMIN - REPORTS | TASKS
+
+* 3rd Sprint (2 weeks): 1. ADMIN - MENTORS
+                       2, ADMIN - MENTOR MANAGERS
+
+* 4th Sprint (2 weeks): ADMIN - PROGRAMS | CRITERIA SETUP
+
+* 5th Sprint (2 weeks): 1. ADMIN - APPROVAL REQUESTS
+                        2. ADMIN - NOTIFICATION | SEARCH
+                        3.  ADMIN - CERTIFICATES
